@@ -7,7 +7,7 @@ I'm dedicated to mastering the ever-evolving world of software development and a
 
 ### Skills & Experience:
 ✔ PHP / Laravel / WordPress Theme & Plugin Development <br>  
-✔ JavaScript / TypeScript / React.js / Next.js <br>  
+✔ JavaScript / TypeScript / React.js / Next.js / Express.js / NestJS <br>  
 ✔ MySQL / MongoDB / PostgreSQL <br>  
 ✔ HTML / CSS / Tailwind <br>  
 ✔ REST API / GraphQL <br>
@@ -15,11 +15,11 @@ I'm dedicated to mastering the ever-evolving world of software development and a
 ✔ AI Automation / Claude / ChatGPT / n8n <br><br>
 
 🔭 My core expertise is WordPress website development, custom plugin and theme development, which is how I make a living. <br>  
-🌱 I also have solid experience with Laravel, React.js, MySQL, PostgreSQL, and custom web development. <br><br>  
+🌱 I also have solid experience with custom web development using Laravel, React.js, Next.js, Node.js, NestJS, MySQL, PostgreSQL, MongoDB etc. <br><br>  
 
 💬 Ask me about your project. <br>
 📫 Email me: hello.kazimdev@gmail.com <br>
 💬 DM me at WhatsApp: +880 1739 530 410 <br> <br>
 
 
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/kazimalamin) [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/upwork.svg' alt='upwork' height='40'>](https://www.upwork.com/freelancers/~01e7a7c3690adbb2aa) [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/fiverr.svg' alt='fiverr' height='40'>](https://www.fiverr.com/users/mak_alamin)
+[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/kazimalamin)
