@@ -1,12 +1,13 @@
 ## Hi there 👋,
 ### My name is Abul Kazim Alamin. I'm a professional Full Stack Web Developer & WordPress Expert.
 
-Currently, I work in web development projects focusing on backend development for clients and companies worldwide.  
+Currently, I work in web development projects as a full stack developer for clients and companies worldwide.  
 I'm an enthusiastic developer with a strong focus on modern web technologies and a growing interest in the latest AI innovations.  
-I'm dedicated to mastering the ever-evolving world of software development and always open to great opportunities.
+I'm dedicated to mastering the ever-evolving world of software engineering and always open to great opportunities.
 
 ### Skills & Experience:
-✔ PHP / Laravel / WordPress Theme & Plugin Development <br>  
+✔ WordPress Development / WordPress Theme & Plugin Development <br>
+✔ PHP / Laravel <br>
 ✔ JavaScript / TypeScript / React.js / Next.js / Express.js / NestJS <br>  
 ✔ MySQL / MongoDB / PostgreSQL <br>  
 ✔ HTML / CSS / Tailwind <br>  
@@ -22,4 +23,4 @@ I'm dedicated to mastering the ever-evolving world of software development and a
 💬 DM me at WhatsApp: +880 1739 530 410 <br> <br>
 
 
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/kazimalamin)
+Find me on: [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/kazimalamin)
