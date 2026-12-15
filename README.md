@@ -1,5 +1,5 @@
-## Hi there 👋,
-### I'm Kazim. I'm a professional Full Stack Web Developer & WordPress Expert.
+## Hey! 👋 Nice to see you.
+### My name is Abul Kazim Alamin. I'm a professional Full Stack Web Developer & WordPress Expert.
 
 Over the last 10 years, I've been building high-performance websites, scalable web applications, and practical digital solutions that solve real business problems.
 With 500+ projects delivered, I work with clients and companies worldwide, combining full-stack development expertise with a business-focused mindset.
