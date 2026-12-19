@@ -2,7 +2,7 @@
 ### My name is Abul Kazim Alamin.
 #### I'm a professional Full Stack Web Developer & WordPress Expert.
 
-Over the last 10 years, I've been building high-performance websites, scalable web applications, and practical digital solutions that solve real business problems.
+Over the last 10 years, I've been building high-performance websites and practical digital solutions that solve real business problems.
 With 500+ projects delivered, I work with clients and companies worldwide, combining full-stack development expertise with a business-focused mindset.
 I'm passionate about building useful products, exploring modern technologies, and using AI to make software development smarter and more efficient.
 
@@ -11,7 +11,7 @@ I'm passionate about building useful products, exploring modern technologies, an
 
 🌱 WordPress themes, plugins, and WooCommerce solutions <br>
 
-🌱 High-performance and secure web platforms <br>
+🌱 High-performance and secure web solutions <br>
 
 🌱 Scalable applications using modern JavaScript frameworks <br>
 
