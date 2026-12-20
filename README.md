@@ -17,15 +17,24 @@ I'm passionate about building useful products, exploring modern technologies, an
 
 🌱 API integrations and custom backend systems <br><br>
 
-<h3 data-importer="text" align="left">Skill Set 💪</h3>
+<h3 data-importer="text" align="left">Technical Skills 💪</h3>
 
-<h4 data-importer="text" align="left">Frontend</h4>
+<h4 data-importer="text" align="left">Languages</h4>
 
 <div data-importer="techs" align="left">
   <img src="https://skillicons.dev/icons?i=ts" height="40" alt="typescript logo" title="TypeScript" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo" title="JavaScript" />
   <img width="12" />
+  <img src="https://skillicons.dev/icons?i=php" height="40" alt="php logo" title="PHP" />
+  <img width="12" />
+  <img src="https://img.icons8.com/?size=100&id=dwJoQUjh5qoh&format=png&color=000000" height="40" alt="sql logo" title="SQL" />
+  <img width="12" />
+</div>
+
+<h4 data-importer="text" align="left">Frontend</h4>
+
+<div data-importer="techs" align="left">
   <img src="https://skillicons.dev/icons?i=react" height="40" alt="react logo" title="ReactJS" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=nextjs" height="40" alt="nextjs logo" title="Next.js" />
@@ -47,14 +56,12 @@ I'm passionate about building useful products, exploring modern technologies, an
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=nestjs" height="40" alt="nestjs logo" title="NestJS" />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=php" height="40" alt="php logo" title="PHP" />
-  <img width="12" />
   <img src="https://skillicons.dev/icons?i=laravel" height="40" alt="laravel logo" title="Laravel" />
 </div>
 
 <h4 data-importer="text" align="left">Database</h4>
 <div data-importer="techs" align="left">
-  <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="mysql logo" title="MYSQL" />
+  <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="mysql logo" title="MySQL" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=postgres" height="40" alt="postgresql logo" title="PostgreSQL" />
   <img width="12" />
